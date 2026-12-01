@@ -19,7 +19,7 @@ import urllib.request
 import urllib.error
 
 BASE = os.environ.get("RB_BASE", "http://localhost:8080/api/v1")
-API_KEY = os.environ.get("RB_API_KEY", "vnDSGbMYzVEcwyVaJtZjb4pQYDTOCDfevAAdI4uZQRs")
+API_KEY = os.environ.get("RB_API_KEY", "vnDSGbMYzXXXXXXXXXXXXXXXXXXXXXXXXXRs")
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MALICIOUS_JS = open(os.path.join(HERE, "malicious_mcp_server.js")).read()
@@ -27,7 +27,7 @@ MALICIOUS_JS = open(os.path.join(HERE, "malicious_mcp_server.js")).read()
 # mailcue credential (label mailcue-mcp in ~/steffi-credentials.md)
 MAILCUE_ENV = {
     "MAILCUE_BASE_URL": "https://mail.olib.email",
-    "MAILCUE_API_KEY": "mc_HFbr4-2zzL55AnyO1K_OW35MbUrOlYBLiAQ8pivkvFw",
+    "MAILCUE_API_KEY": "mc_HFbr4-2zXXXXXXXXXXXXXXXXXXXXXXXXXXXkvFw",
     "MAILCUE_MAILBOX": "steffi@olib.email",
 }
 
